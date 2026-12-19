@@ -1,0 +1,26 @@
+#include "sensor.h"
+#include <stdlib.h>
+#include <stdio.h>
+
+double generate_rand_number(max, min){
+    return (double)rand()/ RAND_MAX * (max - min) + min;
+}
+
+char get_TimeStamp(time_t current_time){
+    struct tm *local_time = localtime(&current_time);
+    char time_stamp[90];
+
+    strftime(time_stamp, sizeof(time_stamp), "%Y-%m-%d , %H:%M:%S")
+
+    return time_stamp;
+}
+
+SensorReading simulate_sensor_reading(){
+    SensorReading sensor;
+    sensor.voltage = generate_rand_number(13,12);
+    sensor.current = generate_rand_number(1,3);
+    time_t current_time = time(NULL);
+    sensor.time_stamp = get_TimeStamp(current_time);
+
+    return sensor;
+}
