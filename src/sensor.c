@@ -1,5 +1,6 @@
 #include "sensor.h"
 #include <stdlib.h>
+#include <time.h>
 #include <stdio.h>
 
 double generate_rand_number(double max, double min){
@@ -15,7 +16,7 @@ char *get_TimeStamp(time_t current_time){
     return time_stamp;
 }
 
-SensorReading simulate_sensor_reading(){
+SensorReading simulate_sensor_reading(void){
     SensorReading sensor;
     sensor.voltage = generate_rand_number(13,12);
     sensor.current = generate_rand_number(1,3);
