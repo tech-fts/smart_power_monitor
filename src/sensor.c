@@ -20,7 +20,7 @@ SensorReading simulate_sensor_reading(){
     sensor.voltage = generate_rand_number(13,12);
     sensor.current = generate_rand_number(1,3);
     time_t current_time = time(NULL);
-    sensor.timestamp = get_TimeStamp(current_time);
+    sensor.timestamp = current_time;
 
     return sensor;
 }
