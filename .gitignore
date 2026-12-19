@@ -1,0 +1,5 @@
+# Generated binaries, object files, and dependency files
+/build/
+
+# Runtime CSV logs
+/data/*.csv
