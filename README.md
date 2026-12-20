@@ -1,5 +1,7 @@
 # Smart Power Monitoring System (C)
 
+[![CI](https://github.com/tech-fts/smart_power_monitor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tech-fts/smart_power_monitor/actions/workflows/ci.yml)
+
 A modular DC power monitoring simulator that runs on your computer without a microcontroller or electrical hardware. It combines simulated sensors with power and energy calculations, threshold alarms, CSV logging, and running statistics.
 
 ## Build and run
@@ -121,25 +123,6 @@ make clean
 ```
 
 The suite covers power and energy calculations, invalid numeric inputs, threshold boundaries, simultaneous alarms and recovery, statistics, CSV headers and appends, finite sampling, closed stdin timing, keyboard and signal shutdown, invalid arguments, and file errors. Tests use temporary CSV files and do not overwrite project logs. `make clean` removes generated executables, objects, and dependency files; logs are retained.
-
-## Two-week learning plan
-
-| Day | Task | C skills |
-| --- | --- | --- |
-| 1 | Design sensor and reading structures | Structs, data types |
-| 2 | Generate simulated voltage and current | Functions, random numbers |
-| 3 | Calculate power and energy | Mathematics, floating point |
-| 4 | Implement threshold detection | Conditions, enums |
-| 5 | Implement alarm states | State transitions |
-| 6 | Run periodic sampling | Time functions |
-| 7 | Integrate the monitoring engine | Modular programming |
-| 8 | Save readings to CSV | File handling |
-| 9 | Calculate statistics | Running aggregates, algorithms |
-| 10 | Add normal and fault simulation modes | Simulation logic |
-| 11 | Write unit tests | Testing |
-| 12 | Handle invalid inputs and errors | Defensive programming |
-| 13 | Improve Makefile and documentation | Build systems |
-| 14 | Final testing and GitHub release | Portfolio preparation |
 
 ## License
 
